@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Intelligence",
+  "description": "Enterprise radar target identification and AI-powered signal processing platform with real-time tracking, 3D globe radar visualization, predictive analytics, and model telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
